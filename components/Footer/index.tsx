@@ -1,9 +1,21 @@
 export default function Footer() {
   return (
     <footer className="border-t border-white/5 bg-[var(--surface)]">
-      <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-        <p className="text-xs text-[var(--muted)] tracking-wide">
+      <div className="max-w-7xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-2">
+        <p className="text-xs text-muted-foreground tracking-wide">
           &copy; {new Date().getFullYear()} Genius. All rights reserved.
+        </p>
+
+        <p className="hidden md:block text-xs text-muted-foreground tracking-wide">
+          Design &amp; development by{" "}
+          <a
+            href="https://intenzze.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[var(--gold)] hover:text-[var(--gold-light)] transition-colors duration-300"
+          >
+            Intenzze
+          </a>
         </p>
 
         <div className="flex items-center gap-4">
@@ -11,7 +23,7 @@ export default function Footer() {
             href="https://facebook.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-[var(--muted)] hover:text-[var(--gold)] transition-colors duration-300"
+            className="text-muted-foreground hover:text-[var(--gold)] transition-colors duration-300"
             aria-label="Facebook"
           >
             <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
@@ -22,7 +34,7 @@ export default function Footer() {
             href="https://instagram.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-[var(--muted)] hover:text-[var(--gold)] transition-colors duration-300"
+            className="text-muted-foreground hover:text-[var(--gold)] transition-colors duration-300"
             aria-label="Instagram"
           >
             <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
@@ -30,6 +42,19 @@ export default function Footer() {
             </svg>
           </a>
         </div>
+
+        {/* Mobile: centered below */}
+        <p className="md:hidden w-full text-center text-xs text-muted-foreground tracking-wide">
+          Design &amp; development by{" "}
+          <a
+            href="https://intenzze.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[var(--gold)] hover:text-[var(--gold-light)] transition-colors duration-300"
+          >
+            Intenzze
+          </a>
+        </p>
       </div>
     </footer>
   );

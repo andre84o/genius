@@ -11,7 +11,7 @@ function formatDate(date: string): string {
 const STATUS_COLORS: Record<BookingStatus, string> = {
   pending: "text-[var(--gold)] border-[var(--gold)]/30 bg-[var(--gold)]/5",
   approved: "text-emerald-400 border-emerald-400/30 bg-emerald-400/5",
-  rejected: "text-[var(--muted)] border-white/10 bg-white/5",
+  rejected: "text-muted-foreground border-white/10 bg-white/5",
 };
 
 export default function AdminDashboard() {
@@ -141,7 +141,7 @@ export default function AdminDashboard() {
               className={`text-xs tracking-[0.1em] uppercase px-4 py-2 border transition-all duration-300 rounded-md ${
                 filterStatus === s
                   ? "border-[var(--gold)]/60 text-[var(--gold)] bg-[var(--gold)]/5"
-                  : "border-white/10 text-[var(--muted)] hover:border-white/20"
+                  : "border-white/10 text-muted-foreground hover:border-white/20"
               }`}
             >
               {s} ({counts[s]})
@@ -152,12 +152,12 @@ export default function AdminDashboard() {
           type="date"
           value={filterDate}
           onChange={(e) => setFilterDate(e.target.value)}
-          className="bg-transparent border border-white/10 px-3 py-2 text-xs text-[var(--foreground)] focus:border-[var(--gold)]/50 focus:outline-none rounded-md"
+          className="bg-transparent border border-white/10 px-3 py-2 text-xs text-foreground focus:border-[var(--gold)]/50 focus:outline-none rounded-md"
         />
         {filterDate && (
           <button
             onClick={() => setFilterDate("")}
-            className="text-xs text-[var(--muted)] hover:text-[var(--foreground)] transition-colors"
+            className="text-xs text-muted-foreground hover:text-foreground transition-colors"
           >
             Clear date
           </button>
@@ -171,10 +171,10 @@ export default function AdminDashboard() {
       )}
 
       {loading ? (
-        <p className="text-[var(--muted)]">Loading bookings...</p>
+        <p className="text-muted-foreground">Loading bookings...</p>
       ) : bookings.length === 0 ? (
         <div className="text-center py-16">
-          <p className="text-[var(--muted)]">No bookings found.</p>
+          <p className="text-muted-foreground">No bookings found.</p>
         </div>
       ) : (
         <div className="space-y-4">
@@ -187,7 +187,7 @@ export default function AdminDashboard() {
                 {/* Booking Info */}
                 <div className="flex-1 min-w-0">
                   <div className="flex items-center gap-3 mb-2">
-                    <h3 className="text-sm font-medium text-[var(--foreground)]">
+                    <h3 className="text-sm font-medium text-foreground">
                       {booking.name}
                     </h3>
                     <span
@@ -201,59 +201,59 @@ export default function AdminDashboard() {
 
                   <div className="grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-2 text-xs">
                     <div>
-                      <span className="text-[var(--muted)]">Date:</span>{" "}
-                      <span className="text-[var(--foreground)]/70">
+                      <span className="text-muted-foreground">Date:</span>{" "}
+                      <span className="text-muted-foreground">
                         {formatDate(booking.date)}
                       </span>
                     </div>
                     <div>
-                      <span className="text-[var(--muted)]">Time:</span>{" "}
-                      <span className="text-[var(--foreground)]/70">
+                      <span className="text-muted-foreground">Time:</span>{" "}
+                      <span className="text-muted-foreground">
                         {booking.time}
                       </span>
                     </div>
                     <div>
-                      <span className="text-[var(--muted)]">Guests:</span>{" "}
-                      <span className="text-[var(--foreground)]/70">
+                      <span className="text-muted-foreground">Guests:</span>{" "}
+                      <span className="text-muted-foreground">
                         {booking.guests}
                       </span>
                     </div>
                     <div>
-                      <span className="text-[var(--muted)]">Zone:</span>{" "}
-                      <span className="text-[var(--foreground)]/70 capitalize">
+                      <span className="text-muted-foreground">Zone:</span>{" "}
+                      <span className="text-muted-foreground capitalize">
                         {booking.zone}
                       </span>
                     </div>
                     <div>
-                      <span className="text-[var(--muted)]">Email:</span>{" "}
-                      <span className="text-[var(--foreground)]/70">
+                      <span className="text-muted-foreground">Email:</span>{" "}
+                      <span className="text-muted-foreground">
                         {booking.email}
                       </span>
                     </div>
                     <div>
-                      <span className="text-[var(--muted)]">Phone:</span>{" "}
-                      <span className="text-[var(--foreground)]/70">
+                      <span className="text-muted-foreground">Phone:</span>{" "}
+                      <span className="text-muted-foreground">
                         {booking.phone}
                       </span>
                     </div>
                     {booking.tableNumber && (
                       <div>
-                        <span className="text-[var(--muted)]">Table:</span>{" "}
+                        <span className="text-muted-foreground">Table:</span>{" "}
                         <span className="text-[var(--gold)]">
                           #{booking.tableNumber}
                         </span>
                       </div>
                     )}
                     <div>
-                      <span className="text-[var(--muted)]">Ref:</span>{" "}
-                      <span className="text-[var(--foreground)]/70 font-mono">
+                      <span className="text-muted-foreground">Ref:</span>{" "}
+                      <span className="text-muted-foreground font-mono">
                         {booking.id.slice(0, 8).toUpperCase()}
                       </span>
                     </div>
                   </div>
 
                   {booking.notes && (
-                    <p className="mt-2 text-xs text-[var(--foreground)]/40 italic">
+                    <p className="mt-2 text-xs text-muted-foreground/60 italic">
                       &quot;{booking.notes}&quot;
                     </p>
                   )}
@@ -284,7 +284,7 @@ export default function AdminDashboard() {
                   )}
                   <button
                     onClick={() => setDeleteConfirm(booking.id)}
-                    className="text-xs tracking-[0.1em] uppercase px-3 py-1.5 border border-white/10 text-[var(--muted)] hover:text-red-400 hover:border-red-400/30 transition-all duration-300 rounded-md"
+                    className="text-xs tracking-[0.1em] uppercase px-3 py-1.5 border border-white/10 text-muted-foreground hover:text-red-400 hover:border-red-400/30 transition-all duration-300 rounded-md"
                   >
                     Delete
                   </button>
@@ -294,7 +294,7 @@ export default function AdminDashboard() {
               {/* Approve dialog - table selection */}
               {approveTarget === booking.id && (
                 <div className="mt-4 pt-4 border-t border-white/5 flex flex-wrap items-center gap-3">
-                  <span className="text-xs text-[var(--muted)]">
+                  <span className="text-xs text-muted-foreground">
                     Assign table:
                   </span>
                   <div className="flex gap-2">
@@ -305,7 +305,7 @@ export default function AdminDashboard() {
                         className={`w-8 h-8 text-xs border transition-all duration-300 rounded-md ${
                           selectedTable === t
                             ? "border-[var(--gold)]/60 text-[var(--gold)] bg-[var(--gold)]/10"
-                            : "border-white/10 text-[var(--muted)] hover:border-white/20"
+                            : "border-white/10 text-muted-foreground hover:border-white/20"
                         }`}
                       >
                         {t}
@@ -320,7 +320,7 @@ export default function AdminDashboard() {
                   </button>
                   <button
                     onClick={() => setApproveTarget(null)}
-                    className="text-xs text-[var(--muted)] hover:text-[var(--foreground)] transition-colors"
+                    className="text-xs text-muted-foreground hover:text-foreground transition-colors"
                   >
                     Cancel
                   </button>
@@ -335,16 +335,16 @@ export default function AdminDashboard() {
       {deleteConfirm && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm">
           <div className="bg-[var(--surface)] border border-white/10 p-8 max-w-sm w-full mx-4 text-center">
-            <p className="text-sm text-[var(--foreground)] mb-2">
+            <p className="text-sm text-foreground mb-2">
               Delete this booking?
             </p>
-            <p className="text-xs text-[var(--muted)] mb-6">
+            <p className="text-xs text-muted-foreground mb-6">
               This action cannot be undone.
             </p>
             <div className="flex justify-center gap-3">
               <button
                 onClick={() => setDeleteConfirm(null)}
-                className="text-xs tracking-[0.1em] uppercase px-4 py-2 border border-white/10 text-[var(--muted)] hover:text-[var(--foreground)] transition-all duration-300 rounded-md"
+                className="text-xs tracking-[0.1em] uppercase px-4 py-2 border border-white/10 text-muted-foreground hover:text-foreground transition-all duration-300 rounded-md"
               >
                 Cancel
               </button>

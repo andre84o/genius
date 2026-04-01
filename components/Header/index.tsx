@@ -9,6 +9,7 @@ const navLinks = [
   { href: "/about", label: "About" },
   { href: "/booking", label: "Book" },
   { href: "/contact", label: "Contact" },
+  { href: "/admin", label: "Admin" },
 ];
 
 export default function Header() {
@@ -56,7 +57,7 @@ export default function Header() {
               className={`nav-link text-sm tracking-[0.15em] uppercase transition-colors duration-300 ${
                 pathname === link.href
                   ? "text-[var(--gold)]"
-                  : "text-[var(--foreground)]/70 hover:text-[var(--foreground)]"
+                  : "text-muted-foreground hover:text-foreground"
               }`}
             >
               {link.label}
@@ -131,7 +132,7 @@ export default function Header() {
                 className={`py-3 text-sm tracking-[0.2em] uppercase transition-colors duration-300 border-b border-white/5 ${
                   pathname === link.href
                     ? "text-[var(--gold)]"
-                    : "text-[var(--foreground)]/60 hover:text-[var(--foreground)]"
+                    : "text-muted-foreground hover:text-foreground"
                 }`}
                 style={{ animationDelay: `${i * 100}ms` }}
               >
@@ -147,7 +148,7 @@ export default function Header() {
                 href="https://facebook.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[var(--muted)] hover:text-[var(--gold)] transition-colors duration-300"
+                className="text-muted-foreground hover:text-[var(--gold)] transition-colors duration-300"
                 aria-label="Facebook"
               >
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
@@ -158,7 +159,7 @@ export default function Header() {
                 href="https://instagram.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[var(--muted)] hover:text-[var(--gold)] transition-colors duration-300"
+                className="text-muted-foreground hover:text-[var(--gold)] transition-colors duration-300"
                 aria-label="Instagram"
               >
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">

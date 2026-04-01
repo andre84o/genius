@@ -19,7 +19,7 @@ export default function BookingPage() {
           <h1 className="text-4xl md:text-6xl font-light tracking-[0.15em] uppercase mb-6">
             Book a Table
           </h1>
-          <p className="text-[var(--foreground)]/50 leading-relaxed max-w-xl mx-auto">
+          <p className="text-muted-foreground leading-relaxed max-w-xl mx-auto">
             Select your preferred seating, date, and time. We will confirm your
             reservation as soon as possible.
           </p>
@@ -31,13 +31,13 @@ export default function BookingPage() {
         <div className="max-w-2xl mx-auto grid grid-cols-2 gap-4">
           <div className="text-center p-6 border border-white/5">
             <p className="text-2xl font-light text-[var(--gold)] mb-1">8</p>
-            <p className="text-xs tracking-[0.2em] uppercase text-[var(--muted)]">
+            <p className="text-xs tracking-[0.2em] uppercase text-muted-foreground">
               Indoor Tables
             </p>
           </div>
           <div className="text-center p-6 border border-white/5">
             <p className="text-2xl font-light text-[var(--gold)] mb-1">4</p>
-            <p className="text-xs tracking-[0.2em] uppercase text-[var(--muted)]">
+            <p className="text-xs tracking-[0.2em] uppercase text-muted-foreground">
               Outdoor Tables
             </p>
           </div>

@@ -18,7 +18,7 @@ export default function ContactPage() {
           <h1 className="text-4xl md:text-6xl font-light tracking-[0.15em] uppercase mb-6">
             Contact
           </h1>
-          <p className="text-[var(--foreground)]/50 leading-relaxed max-w-xl mx-auto">
+          <p className="text-muted-foreground leading-relaxed max-w-xl mx-auto">
             We would love to hear from you. Whether it is a reservation, a
             private event, or simply a question — reach out to us.
           </p>
@@ -30,7 +30,7 @@ export default function ContactPage() {
         <div className="max-w-4xl mx-auto grid md:grid-cols-2 gap-16">
           {/* Contact Details */}
           <div>
-            <h2 className="text-2xl font-light tracking-wide mb-8 text-[var(--foreground)]">
+            <h2 className="text-2xl font-light tracking-wide mb-8 text-foreground">
               Information
             </h2>
 
@@ -39,7 +39,7 @@ export default function ContactPage() {
                 <p className="text-xs tracking-[0.2em] uppercase text-[var(--gold)] mb-2">
                   Address
                 </p>
-                <p className="text-[var(--foreground)]/60 leading-relaxed">
+                <p className="text-foreground/60 leading-relaxed">
                   Paseo Marítimo, 42
                   <br />
                   29602 Marbella, Spain
@@ -52,7 +52,7 @@ export default function ContactPage() {
                 </p>
                 <a
                   href="tel:+34951000000"
-                  className="text-[var(--foreground)]/60 hover:text-[var(--foreground)] transition-colors duration-300"
+                  className="text-foreground/60 hover:text-foreground transition-colors duration-300"
                 >
                   +34 951 000 000
                 </a>
@@ -64,7 +64,7 @@ export default function ContactPage() {
                 </p>
                 <a
                   href="mailto:hello@geniuslounge.es"
-                  className="text-[var(--foreground)]/60 hover:text-[var(--foreground)] transition-colors duration-300"
+                  className="text-foreground/60 hover:text-foreground transition-colors duration-300"
                 >
                   hello@geniuslounge.es
                 </a>
@@ -74,11 +74,11 @@ export default function ContactPage() {
                 <p className="text-xs tracking-[0.2em] uppercase text-[var(--gold)] mb-2">
                   Opening Hours
                 </p>
-                <div className="text-[var(--foreground)]/60 space-y-1">
+                <div className="text-foreground/60 space-y-1">
                   <p>Tue — Thu: 18:00 – 01:00</p>
                   <p>Fri — Sat: 18:00 – 03:00</p>
                   <p>Sun: 18:00 – 00:00</p>
-                  <p className="text-[var(--muted)] text-sm">Monday: Closed</p>
+                  <p className="text-muted-foreground text-sm">Monday: Closed</p>
                 </div>
               </div>
 
@@ -91,7 +91,7 @@ export default function ContactPage() {
                     href="https://facebook.com"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-[var(--muted)] hover:text-[var(--gold)] transition-colors duration-300"
+                    className="text-muted-foreground hover:text-[var(--gold)] transition-colors duration-300"
                     aria-label="Facebook"
                   >
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
@@ -102,7 +102,7 @@ export default function ContactPage() {
                     href="https://instagram.com"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-[var(--muted)] hover:text-[var(--gold)] transition-colors duration-300"
+                    className="text-muted-foreground hover:text-[var(--gold)] transition-colors duration-300"
                     aria-label="Instagram"
                   >
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
@@ -116,7 +116,7 @@ export default function ContactPage() {
 
           {/* Contact Form */}
           <div>
-            <h2 className="text-2xl font-light tracking-wide mb-8 text-[var(--foreground)]">
+            <h2 className="text-2xl font-light tracking-wide mb-8 text-foreground">
               Send a Message
             </h2>
 
@@ -124,7 +124,7 @@ export default function ContactPage() {
               <div>
                 <label
                   htmlFor="name"
-                  className="block text-xs tracking-[0.15em] uppercase text-[var(--muted)] mb-2"
+                  className="block text-xs tracking-[0.15em] uppercase text-muted-foreground mb-2"
                 >
                   Name
                 </label>
@@ -133,14 +133,14 @@ export default function ContactPage() {
                   id="name"
                   name="name"
                   required
-                  className="w-full bg-transparent border-b border-white/10 py-3 text-[var(--foreground)] focus:border-[var(--gold)]/50 focus:outline-none transition-colors duration-300"
+                  className="w-full bg-transparent border-b border-white/10 py-3 text-foreground focus:border-[var(--gold)]/50 focus:outline-none transition-colors duration-300"
                 />
               </div>
 
               <div>
                 <label
                   htmlFor="email"
-                  className="block text-xs tracking-[0.15em] uppercase text-[var(--muted)] mb-2"
+                  className="block text-xs tracking-[0.15em] uppercase text-muted-foreground mb-2"
                 >
                   Email
                 </label>
@@ -149,21 +149,21 @@ export default function ContactPage() {
                   id="email"
                   name="email"
                   required
-                  className="w-full bg-transparent border-b border-white/10 py-3 text-[var(--foreground)] focus:border-[var(--gold)]/50 focus:outline-none transition-colors duration-300"
+                  className="w-full bg-transparent border-b border-white/10 py-3 text-foreground focus:border-[var(--gold)]/50 focus:outline-none transition-colors duration-300"
                 />
               </div>
 
               <div>
                 <label
                   htmlFor="subject"
-                  className="block text-xs tracking-[0.15em] uppercase text-[var(--muted)] mb-2"
+                  className="block text-xs tracking-[0.15em] uppercase text-muted-foreground mb-2"
                 >
                   Subject
                 </label>
                 <select
                   id="subject"
                   name="subject"
-                  className="w-full bg-transparent border-b border-white/10 py-3 text-[var(--foreground)]/60 focus:border-[var(--gold)]/50 focus:outline-none transition-colors duration-300 rounded-md"
+                  className="w-full bg-transparent border-b border-white/10 py-3 text-foreground/60 focus:border-[var(--gold)]/50 focus:outline-none transition-colors duration-300 rounded-md"
                 >
                   <option value="reservation" className="bg-[var(--surface)]">
                     Reservation
@@ -180,7 +180,7 @@ export default function ContactPage() {
               <div>
                 <label
                   htmlFor="message"
-                  className="block text-xs tracking-[0.15em] uppercase text-[var(--muted)] mb-2"
+                  className="block text-xs tracking-[0.15em] uppercase text-muted-foreground mb-2"
                 >
                   Message
                 </label>
@@ -189,7 +189,7 @@ export default function ContactPage() {
                   name="message"
                   rows={4}
                   required
-                  className="w-full bg-transparent border-b border-white/10 py-3 text-[var(--foreground)] focus:border-[var(--gold)]/50 focus:outline-none transition-colors duration-300 resize-none"
+                  className="w-full bg-transparent border-b border-white/10 py-3 text-foreground focus:border-[var(--gold)]/50 focus:outline-none transition-colors duration-300 resize-none"
                 />
               </div>
 

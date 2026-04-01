@@ -17,10 +17,10 @@ export default function Home() {
           <p className="animate-fade-in-up text-xs tracking-[0.4em] uppercase text-[var(--gold)] mb-6">
             Restaurant &middot; Bar &middot; Lounge
           </p>
-          <h1 className="animate-fade-in-up animation-delay-200 text-5xl md:text-7xl lg:text-8xl font-light tracking-[0.2em] uppercase text-[var(--foreground)] mb-6">
+          <h1 className="animate-fade-in-up animation-delay-200 text-5xl md:text-7xl lg:text-8xl font-light tracking-[0.2em] uppercase text-foreground mb-6">
             Genius
           </h1>
-          <p className="animate-fade-in-up animation-delay-400 text-base md:text-lg text-[var(--foreground)]/60 font-light leading-relaxed max-w-xl mx-auto mb-10">
+          <p className="animate-fade-in-up animation-delay-400 text-base md:text-lg text-muted-foreground font-light leading-relaxed max-w-xl mx-auto mb-10">
             An exclusive dining and lounge experience on the coast of Spain.
             Where refined cuisine meets the art of the night.
           </p>
@@ -42,15 +42,15 @@ export default function Home() {
             <p className="text-xs tracking-[0.3em] uppercase text-[var(--gold)] mb-4">
               The Experience
             </p>
-            <h2 className="text-3xl md:text-4xl font-light tracking-wide text-[var(--foreground)] mb-6">
+            <h2 className="text-3xl md:text-4xl font-light tracking-wide text-foreground mb-6">
               More Than a Restaurant
             </h2>
-            <p className="text-[var(--foreground)]/50 leading-relaxed mb-4">
+            <p className="text-muted-foreground leading-relaxed mb-4">
               Genius is where culinary artistry meets the vibrant energy of Mediterranean nights.
               Our chefs craft each dish with locally sourced ingredients, drawing inspiration from
               the rich flavours of Spain.
             </p>
-            <p className="text-[var(--foreground)]/50 leading-relaxed">
+            <p className="text-muted-foreground leading-relaxed">
               As the evening unfolds, the restaurant transforms into an elegant lounge —
               signature cocktails, curated music, and an atmosphere designed for those who
               appreciate the finer things.
@@ -61,7 +61,7 @@ export default function Home() {
             <div className="absolute inset-0 flex items-center justify-center">
               <div className="text-center">
                 <div className="w-16 h-[1px] bg-[var(--gold)]/30 mx-auto mb-4" />
-                <p className="text-xs tracking-[0.3em] uppercase text-[var(--muted)]">
+                <p className="text-xs tracking-[0.3em] uppercase text-muted-foreground">
                   Dining &amp; Lounge
                 </p>
                 <div className="w-16 h-[1px] bg-[var(--gold)]/30 mx-auto mt-4" />
@@ -78,7 +78,7 @@ export default function Home() {
             <p className="text-xs tracking-[0.3em] uppercase text-[var(--gold)] mb-4">
               What We Offer
             </p>
-            <h2 className="text-3xl md:text-4xl font-light tracking-wide">
+            <h2 className="text-3xl md:text-4xl font-light tracking-wide text-foreground">
               Three Worlds, One Destination
             </h2>
           </div>
@@ -108,7 +108,7 @@ export default function Home() {
                 <h3 className="text-lg tracking-[0.15em] uppercase text-[var(--gold)] mb-4 font-light">
                   {item.title}
                 </h3>
-                <p className="text-sm text-[var(--foreground)]/50 leading-relaxed">
+                <p className="text-sm text-muted-foreground leading-relaxed">
                   {item.description}
                 </p>
               </div>
@@ -126,11 +126,11 @@ export default function Home() {
           <h2 className="text-3xl md:text-4xl font-light tracking-wide mb-8">
             Open Every Evening
           </h2>
-          <div className="space-y-2 text-[var(--foreground)]/50 mb-10">
+          <div className="space-y-2 text-muted-foreground mb-10">
             <p>Tuesday — Thursday: 18:00 – 01:00</p>
             <p>Friday — Saturday: 18:00 – 03:00</p>
             <p>Sunday: 18:00 – 00:00</p>
-            <p className="text-[var(--muted)] text-sm mt-4">Monday: Closed</p>
+            <p className="text-muted-foreground text-sm mt-4">Monday: Closed</p>
           </div>
           <Link
             href="/contact"
